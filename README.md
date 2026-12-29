@@ -74,4 +74,4 @@ The original paper does not give the exact bit positions of the key schedule, so
 
 ## Team
 
-Built by Amr Yehya Abdelmonem and Omar Yasser Mashhoor for the Computer Security course, Spring 2026. The key schedule, tests and analysis were rewritten after the first version, with AI assistance (Claude).
+Built by Amr Yehya Abdelmonem and Omar Yasser Mashhoor for the Computer Security course, Spring 2026. The key schedule, tests and analysis were rewritten after the first version.
